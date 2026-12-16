@@ -26,7 +26,7 @@ assets/
 ## TODO
 
 - [x] **Resume PDF:** export a copy of your resume **without your street address and phone number** and save it as `assets/Ethan_Valente_Resume.pdf`. The "Download Resume" button stays hidden until the file exists.
-- [ ] **LinkedIn:** in `index.html`, replace the two `href="#"` on links with `class="linkedin-link"` with your LinkedIn URL. They stay hidden until you do.
+- [x] **LinkedIn:** in `index.html`, replace the two `href="#"` on links with `class="linkedin-link"` with your LinkedIn URL. They stay hidden until you do.
 - [ ] **Capital Skin job title:** add it in the Experience section if you had one.
 - [ ] **Project photos:** add a photo for each project (see below).
 
