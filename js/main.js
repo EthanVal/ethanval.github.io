@@ -54,12 +54,12 @@
     if (a.getAttribute("href") === "#") a.closest("li").hidden = true;
   });
 
-  // Hide the resume button until assets/Ethan_Valente_Resume.pdf exists.
-  var resumeBtn = document.querySelector('a[href$="Ethan_Valente_Resume.pdf"]');
-  if (resumeBtn && window.fetch) {
-    fetch(resumeBtn.getAttribute("href"), { method: "HEAD" })
-      .then(function (r) { if (!r.ok) resumeBtn.hidden = true; })
-      .catch(function () { resumeBtn.hidden = true; });
+  // Hide the CV button until assets/Ethan_Valente_CV.pdf exists.
+  var CVBtn = document.querySelector('a[href$="Ethan_Valente_CV.pdf"]');
+  if (CVBtn && window.fetch) {
+    fetch(CVBtn.getAttribute("href"), { method: "HEAD" })
+      .then(function (r) { if (!r.ok) CVBtn.hidden = true; })
+      .catch(function () { CVBtn.hidden = true; });
   }
 
   // ---------- Scroll reveal ----------
